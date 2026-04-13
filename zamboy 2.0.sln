@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35431.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zamboy 2.0", "zamboy 2.0.csproj", "{5AB15402-2B4A-4F7E-A811-9BE8CC2421E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5AB15402-2B4A-4F7E-A811-9BE8CC2421E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AB15402-2B4A-4F7E-A811-9BE8CC2421E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AB15402-2B4A-4F7E-A811-9BE8CC2421E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AB15402-2B4A-4F7E-A811-9BE8CC2421E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {17732602-75C6-4DFA-B5D1-950C0BBC0DE5}
+	EndGlobalSection
+EndGlobal
